@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Tasky | Gestión de Tareas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <h2>Tasky</h2>
+    <nav>
+      <a class="active">Dashboard</a>
+      <a>Tasks</a>
+      <a>Calendar</a>
+      <a>Members</a>
+    </nav>
+  </aside>
+
+
+  <main class="main">
+    <header class="topbar">
+      <input type="search" placeholder="Search tasks...">
+      <button id="btnAdd">+ Add task</button>
+    </header>
+
+    <section class="tasks-grid" id="tasksContainer"></section>
+  </main>
+
+  <div class="modal hidden" id="taskModal">
+    <div class="modal-content">
+      <h3 id="modalTitle">Nueva Tarea</h3>
+
+      <form id="taskForm">
+        <input type="text" id="title" placeholder="Título de la tarea" required>
+
+        <textarea id="description" placeholder="Descripción detallada" required></textarea>
+
+        <input type="date" id="date" required>
+
+        <select id="subject" required>
+          <option value="">Materia</option>
+          <option>Matemática</option>
+          <option>Lengua Española</option>
+          <option>Ciencias</option>
+          <option>Historia</option>
+          <option>Informática</option>
+        </select>
+
+        <select id="priority" required>
+          <option value="">Prioridad</option>
+          <option value="low">Baja</option>
+          <option value="medium">Media</option>
+          <option value="high">Alta</option>
+        </select>
+
+        <div class="form-buttons">
+          <button type="submit">Guardar</button>
+          <button type="button" id="closeModal">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
